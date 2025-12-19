@@ -1,0 +1,66 @@
+.container {
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+.toggleButton {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 0.875rem;
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.toggleButton:hover {
+    color: #e2e8f0;
+}
+
+.inputWrapper {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.input {
+    background: transparent;
+    border: none;
+    color: white;
+    font-family: monospace;
+    flex: 1;
+    font-size: 0.875rem;
+    padding: 0.25rem;
+}
+
+.input:focus {
+    outline: none;
+}
+
+.saveButton {
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.saveButton:hover {
+    background: #4338ca;
+}
+
+.status {
+    margin-left: 0.5rem;
+    font-size: 0.75rem;
+    color: #4ade80;
+}

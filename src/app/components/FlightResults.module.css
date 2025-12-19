@@ -1,0 +1,214 @@
+.resultsContainer {
+    width: 100%;
+    max-width: 56rem;
+    /* max-w-4xl */
+    margin: 3rem auto 0;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.noResults {
+    text-align: center;
+    margin-top: 3rem;
+    animation: slideUp 0.7s ease-out forwards;
+}
+
+.noResultsText {
+    color: #94a3b8;
+    /* slate-400 */
+    font-size: 1.125rem;
+}
+
+.card {
+    backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    transition: background-color 0.3s;
+    animation: slideUp 0.7s ease-out forwards;
+    animation-fill-mode: backwards;
+}
+
+.card:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.cardHeader {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+    .cardHeader {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.flightNumber {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: -0.025em;
+}
+
+.flightLabel {
+    color: #a5b4fc;
+    /* indigo-300 */
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-top: 0.25rem;
+}
+
+.statusBadge {
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    background-color: rgba(16, 185, 129, 0.2);
+    /* emerald-500/20 */
+    color: #6ee7b7;
+    /* emerald-300 */
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+@media (min-width: 768px) {
+    .statusBadge {
+        margin-top: 0;
+    }
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    position: relative;
+}
+
+@media (min-width: 768px) {
+    .detailsGrid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.columnLeft {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .columnLeft {
+        text-align: left;
+    }
+}
+
+.columnCenter {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .columnCenter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.7;
+    }
+}
+
+.columnRight {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .columnRight {
+        text-align: right;
+    }
+}
+
+.label {
+    display: block;
+    color: #94a3b8;
+    /* slate-400 */
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.time {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.25rem;
+    line-height: 1;
+}
+
+.date {
+    display: block;
+    color: #cbd5e1;
+    /* slate-300 */
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+.timezone {
+    color: #94a3b8;
+    /* slate-400 */
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.location {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #e0e7ff;
+    /* indigo-100 */
+}
+
+.airportCode {
+    color: #64748b;
+    /* slate-500 */
+    font-family: monospace;
+    font-size: 0.875rem;
+}
+
+.pathLine {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #818cf8, transparent);
+    position: relative;
+}
+
+.planeIcon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0.75rem;
+    height: 0.75rem;
+    background-color: #6366f1;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+}
+
+.pathLabel {
+    font-size: 0.75rem;
+    color: #a5b4fc;
+    margin-top: 0.5rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}

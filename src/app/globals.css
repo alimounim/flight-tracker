@@ -1,0 +1,82 @@
+:root {
+  /* Rich, deep background colors */
+  --background-hsl: 222, 47%, 11%;
+  /* #0f172a */
+  --foreground-hsl: 210, 40%, 98%;
+  /* #f8fafc */
+
+  --primary-hsl: 252, 59%, 50%;
+  /* #6366f1 - Indigo 500 */
+  --secondary-hsl: 333, 71%, 51%;
+  /* #ec4899 - Pink 500 */
+
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  color: hsl(var(--foreground-hsl));
+  background-color: hsl(var(--background-hsl));
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  /* Complex gradient background */
+  background-image:
+    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+/* Animations included globally for ease of use */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.fade-in-up {
+  animation: slideUp 0.7s ease-out forwards;
+}
+
+/* Utility classes that might be useful */
+.text-gradient {
+  background: linear-gradient(to right, #818cf8, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
